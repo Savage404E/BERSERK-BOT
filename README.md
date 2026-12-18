@@ -1,6 +1,6 @@
 # BERSERK DISCORD BOT
 
-This Repo are the codes for BERSERK Bot! it is not extract copies of code!
+> They call me, Black Swordsman. You can just call me BERSERK.
 <div align="center">
   <center><img src="https://raw.githubusercontent.com/Savage404E/BERSERK-BOT/refs/heads/main/iamBerserk.png" width="150"></center>
   <br>
