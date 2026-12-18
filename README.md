@@ -14,9 +14,9 @@
 
 ## Check :
 
-- SAVAGE GAME WEBSITE : https://github.com/Savage404E/SAVAGE-WEBSITE
-- LIVE: https://savage404e.github.io/SAVAGE-WEBSITE/
-- SAVAGE RULES WEBSITE : https://github.com/Savage404E/SAVAGE-RULES
+- SAVAGE GAME WEBSITE : https://github.com/Savage404E/BERSERK-WEBSITE
+- LIVE: https://savage404e.github.io/BERSERK-WEBSITE/
+- SAVAGE RULES WEBSITE : https://savage404e.github.io/BERSERK-WEBSITE/rules.html
 
 ---
 <div align="center">
