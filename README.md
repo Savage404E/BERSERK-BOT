@@ -1,6 +1,6 @@
-# SAVAGE IS GAME BOT 
+# BERSERK DISCORD BOT
 
-This Repo are the codes for SAVAGE Bot! it is not extract code of SAVAGE BOT !
+This Repo are the codes for BERSERK Bot! it is not extract copies of code!
 <div align="center">
   <center><img src="https://raw.githubusercontent.com/Savage404E/SAVAGE-BOT/refs/heads/main/savage_boy.png" width="150"></center>
   <br>
