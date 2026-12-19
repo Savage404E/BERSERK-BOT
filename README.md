@@ -1,10 +1,10 @@
-# BERSERK DISCORD BOT
+<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/3ed76ab4-b992-400c-abca-af5105489436" /># BERSERK DISCORD BOT
 
 > They call me, Black Swordsman. You can just call me BERSERK.
 <div align="center">
   <center><img src="https://raw.githubusercontent.com/Savage404E/BERSERK-BOT/refs/heads/main/iamBerserk.png" width="150"></center>
   <br>
-  [![Discord](https://shields.io)](https://discord.gg/besavage)
+  <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/fc7d722a-a40d-42d1-9e3c-b978d5831368" />
   <a href="https://discord.gg/besavage"><img src="https://invidget.switchblade.xyz/besavage" alt="Discord Invite"/> </a>
   <br/>
   <br><small><p>join our Official Discord Server SAVAGE ! <br/>
