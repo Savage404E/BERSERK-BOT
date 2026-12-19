@@ -11,7 +11,7 @@
   </a>
 </p>
   <br/>
-  <br><small><p>join our Official Discord Server SAVAGE ! <br/>
+  <br><small><p>join our Official Discord Server __SAVAGE__ ! <br/>
 </div>
 
 ---
