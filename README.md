@@ -7,7 +7,7 @@
   <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/fc7d722a-a40d-42d1-9e3c-b978d5831368" />
   <a href="https://discord.gg/besavage">
   <img src="https://switchblade.xyz" alt="Join SAVAGE on Discord" />
-</a>
+  </a>
   <br/>
   <br><small><p>join our Official Discord Server SAVAGE ! <br/>
 </div>
