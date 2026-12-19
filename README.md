@@ -5,7 +5,6 @@
   <center><img src="https://raw.githubusercontent.com/Savage404E/BERSERK-BOT/refs/heads/main/iamBerserk.png" width="150"></center>
   <br>
   <a href="https://discord.gg/besavage"><img src="https://invidget.switchblade.xyz/besavage" alt="Discord Invite"/> </a>
-  <a href="https://discord.gg/savage-1189460443736055828"><img src="https://invidget.switchblade.xyz/savage-1189460443736055828" alt="Discord Invite"/> </a>
   <br/>
   <br><small><p>join our Official Discord Server SAVAGE ! <br/>
 </div>
