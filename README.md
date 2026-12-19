@@ -4,6 +4,7 @@
 <div align="center">
   <center><img src="https://raw.githubusercontent.com/Savage404E/BERSERK-BOT/refs/heads/main/iamBerserk.png" width="150"></center>
   <br>
+  [![Discord](https://shields.io)](https://discord.gg/besavage)
   <a href="https://discord.gg/besavage"><img src="https://invidget.switchblade.xyz/besavage" alt="Discord Invite"/> </a>
   <br/>
   <br><small><p>join our Official Discord Server SAVAGE ! <br/>
