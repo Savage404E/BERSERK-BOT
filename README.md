@@ -1,4 +1,4 @@
-<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/3ed76ab4-b992-400c-abca-af5105489436" /> # BERSERK DISCORD BOT
+# BERSERK DISCORD BOT
 
 > They call me, Black Swordsman. You can just call me BERSERK.
 <div align="center">
