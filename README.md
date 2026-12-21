@@ -1,4 +1,4 @@
-# BERSERK DISCORD BOT
+# BERSERK BOT
 
 > They call me, Black Swordsman. You can just call me BERSERK.
 <div align="center">
@@ -11,16 +11,14 @@
   </a>
 </p>
   <br/>
-  <br><small><p>join our Official Discord Server __SAVAGE__ ! <br/>
+  <br><small><p>join our Official Discord Server **SAVAGE** ! <br/>
 </div>
 
 ---
-
 ## Check :
-
-- SAVAGE GAME WEBSITE : https://github.com/Savage404E/BERSERK-WEBSITE
-- LIVE: https://savage404e.github.io/BERSERK-WEBSITE/
-- SAVAGE RULES WEBSITE : https://savage404e.github.io/BERSERK-WEBSITE/rules.html
+- BERSERK WEBSITE CODES: https://github.com/Savage404E/BERSERK-WEBSITE
+- WEBSITE LIVE AT: https://savage404e.github.io/BERSERK-WEBSITE/
+- BERSERK RULES PAGE : https://savage404e.github.io/BERSERK-WEBSITE/rules.html
 
 ---
 <div align="center">
@@ -38,12 +36,4 @@
 ---
   <img src="https://raw.githubusercontent.com/Savage404E/SAVAGE-BOT/refs/heads/main/image_art/mine.png" width="480" alt="SAVAGE screenshot 4">
   <br><br>
-  
----
-  <img src="https://raw.githubusercontent.com/Savage404E/SAVAGE-BOT/refs/heads/main/image_art/zoo.png" width="480" alt="SAVAGE screenshot 5">
-  <br><br>
-  
----
-  <img src="https://raw.githubusercontent.com/Savage404E/SAVAGE-BOT/refs/heads/main/image_art/shop.png" width="480" alt="SAVAGE screenshot 6">
-</div>
 
