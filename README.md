@@ -23,7 +23,7 @@
 ---
 ## License :
 ### MIT License
-### Copyright (c) 2026 Savage404E
+Copyright (c) 2026 Savage404E
 - File : https://github.com/Savage404E/BERSERK-BOT/blob/main/LICENSE
 
 ---
