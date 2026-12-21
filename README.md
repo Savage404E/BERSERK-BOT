@@ -11,7 +11,7 @@
   </a>
 </p>
   <br/>
-  <br><small><p>join our Official Discord Server **SAVAGE** ! <br/>
+  <br><small><p>join our Official Discord Server SAVAGE ! <br/>
 </div>
 
 ---
@@ -19,6 +19,12 @@
 - BERSERK WEBSITE CODES: https://github.com/Savage404E/BERSERK-WEBSITE
 - WEBSITE LIVE AT: https://savage404e.github.io/BERSERK-WEBSITE/
 - BERSERK RULES PAGE : https://savage404e.github.io/BERSERK-WEBSITE/rules.html
+
+---
+## License :
+MIT License
+Copyright (c) 2026 Savage404E
+File : 
 
 ---
 <div align="center">
@@ -31,9 +37,5 @@
   
 ---
   <img src="https://raw.githubusercontent.com/Savage404E/SAVAGE-BOT/refs/heads/main/image_art/Fish.png" width="480" alt="SAVAGE screenshot 3">
-  <br><br>
-  
----
-  <img src="https://raw.githubusercontent.com/Savage404E/SAVAGE-BOT/refs/heads/main/image_art/mine.png" width="480" alt="SAVAGE screenshot 4">
   <br><br>
 
