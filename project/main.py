@@ -17,14 +17,9 @@ import re
 import logging
 import traceback
 import sys
-from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from dotenv import load_dotenv
-from db import db_get, db_set, db_has, db_delete, migrate_to_normalized_schema
+# etc......
 
-migrate_to_normalized_schema()
 
-#================================================
 #Weighted Probability Utilities
 class WeightedRNG:
     @staticmethod
@@ -250,8 +245,7 @@ bot = commands.Bot(
         replied_user=False,
     ),
 )
-BOT_OWNER_ID = 1243921225554726954
-
+BOT_OWNER_ID = 
 
 @bot.event
 async def on_command_error(ctx, error):
@@ -496,201 +490,26 @@ def cleanup_duplicate_users():
     logging.info(f"Cleaned up {duplicate_count} duplicate user entries")
     return duplicate_count
 
-
-#================================================
 #image to emoji
-S_HEADS_ID = 1460636733464117359
-S_TAILS_ID = 1460636753240264936
-ARROW_ID = 1546197369500991528
-DOT_ID = 1546195209065467975
-QNA_BOOK_ID = 1546992619945725962
-QNA_TIMER_ID = 1546991164383694848
-SAVAGE_CASH_ID = 1554026648251404408
-SOUL_ID = 1546146196303781960
-S_HEART_ID = 1546147996679409724
-DAMAGE_ID = 1546147989226000555
-DUNGEON_ID = 1546147991826726942
-HEALTH_ID = 1546147994049585202
-BOOST_ID = 1546147943911002174
-S_LOVE_ID = 1546152813485097083
-S_CAKE_ID = 1546152837015146618
-S_CROWN_ID = 1546152856699011122
-S_RIZZ_ID = 1546152818174328902
-S_CAT_ID = 1546152816085831710
-AURA_ID = 1546203726031884348
-S_CLOCK_ID = 1190240901243111424
-BAR_SHIELD_ID = 1546154803766366308
-SKULL_SHIELD_ID = 1546154778126712892
-DEVELOPER_BADGE_ID = 1546156656943960104
-BUG_HUNTER_BADGE_ID = 1552193415620464700
-SUPPORTER_BADGE_ID = 1554363240425852939
-MEMBER_BADGE_ID = 1546156703022583948
-LEVEL_50_BADGE_ID = 1546990647737585716
-GAMEPASS_BADGE_ID = 1554364387215679528
-RUM_ID = 1554030604805214358
-RUM_BADGE_ID = 1554016348307460096
-R_RING_ID = 1546159403110109285
-M_RING_ID = 1546159370830872626
-L_RING_ID = 1546159390950817883
-GIFT_ROSE_ID = 1546160176128721037
-GIFT_BASKET_ID = 1546160173171740773
+RUM_BADGE_ID = 
+R_RING_ID = 
+M_RING_ID = 
+L_RING_ID = 
+GIFT_ROSE_ID = 
+GIFT_BASKET_ID = 
 
-GREEN_KEY_ID = 1546142246066192517
-PURPLE_KEY_ID = 1546142219080179802
-RED_KEY_ID = 1546142225946382509
-BLUE_KEY_ID = 1546142221500158014
-BLACK_KEY_ID = 1546142223651840020
+GREEN_KEY_ID = 
+PURPLE_KEY_ID = 
+RED_KEY_ID = 
+BLUE_KEY_ID = 
+BLACK_KEY_ID = 
 
-BASIC_LOOTBOX_ID = 1546143922110079096
-RARE_LOOTBOX_ID = 1546143925197344779
-ETHEREAL_LOOTBOX_ID = 1546143928049209396
-AURA_LOOTBOX_ID = 1546143930293420153
-SAVAGE_LOOTBOX_ID = 1546143933254602814
+BASIC_LOOTBOX_ID = 
+RARE_LOOTBOX_ID = 
+ETHEREAL_LOOTBOX_ID = 
+AURA_LOOTBOX_ID = 
+SAVAGE_LOOTBOX_ID = 
 
-S_HEADS = "🎮"
-S_TAILS = "🎮"
-ARROW = f"🎮"
-DOT = f"🎮"
-QNA_BOOK = f"🎮"
-QNA_TIMER = f"🎮"
-RED_FLAG = "🚩"
-S_BOMB = "💣"
-GREEN_FLAG = "🟩"
-S_PYRAMID = "🔺"
-SAVAGE_CASH = f"🎮"
-SOUL = f"🎮"
-S_HEART = f"🎮"
-DAMAGE = f"🎮"
-DUNGEON = f"🎮"
-HEALTH = f"🎮"
-BOOST = f"🎮"
-S_LOVE = f"🎮"
-S_CAKE = f"🎮"
-S_CROWN = f"🎮"
-S_RIZZ = f"🎮"
-S_CAT = f"🎮"
-AURA = f"🎮"
-BAR_SHIELD = f"🎮"
-SKULL_SHIELD = f"🎮"
-DEVELOPER_BADGE = f"🎮"
-BUG_HUNTER_BADGE = f"🎮"
-SUPPORTER_BADGE = f"🎮"
-MEMBER_BADGE = f"🎮"
-LEVEL_50_BADGE = f"🎮"
-GAMEPASS_BADGE = f"🎮"
-RUM = f"🎮"
-RUM_BADGE = f"🎮"
-R_RING = f"🎮"
-M_RING = f"🎮"
-L_RING = f"🎮"
-GIFT_ROSE = f"🎮"
-GIFT_BASKET = f"🎮"
-GREEN_KEY = f"🎮"
-PURPLE_KEY = f"🎮"
-RED_KEY = f"🎮"
-BLUE_KEY = f"🎮"
-BLACK_KEY = f"🎮"
-BASIC_LOOTBOX = f"🎮"
-RARE_LOOTBOX = f"🎮"
-ETHEREAL_LOOTBOX = f"🎮"
-AURA_LOOTBOX = f"🎮"
-SAVAGE_LOOTBOX = f"🎮"
-
-
-__all__ = [
-    "S_HEADS_ID",
-    "S_TAILS_ID",
-	"ARROW_ID",
-	"DOT_ID",
-    "QNA_BOOK_ID",
-    "QNA_TIMER_ID",
-	"SAVAGE_CASH_ID",
-	"SOUL_ID",
-	"S_HEART_ID",
-	"DAMAGE_ID",
-	"DUNGEON_ID",
-	"HEALTH_ID",
-	"BOOST_ID",
-	"S_LOVE_ID",
-	"S_CAKE_ID",
-	"S_CROWN_ID",
-	"S_RIZZ_ID",
-	"S_CAT_ID",
-    "AURA_ID",
-	"BAR_SHIELD_ID",
-	"SKULL_SHIELD_ID",
-	"DEVELOPER_BADGE_ID",
-	"BUG_HUNTER_BADGE_ID",
-	"SUPPORTER_BADGE_ID",
-	"MEMBER_BADGE_ID",
-	"LEVEL_50_BADGE_ID",
-	"GAMEPASS_BADGE_ID",
-	"RUM_ID",
-	"RUM_BADGE_ID",
-	"R_RING_ID",
-	"M_RING_ID",
-	"L_RING_ID",
-	"GIFT_ROSE_ID",
-	"GIFT_BASKET_ID",
-	"GREEN_KEY_ID",
-	"PURPLE_KEY_ID",
-	"RED_KEY_ID",
-	"BLUE_KEY_ID",
-	"BLACK_KEY_ID",
-	"BASIC_LOOTBOX_ID",
-	"RARE_LOOTBOX_ID",
-	"ETHEREAL_LOOTBOX_ID",
-	"AURA_LOOTBOX_ID",
-	"SAVAGE_LOOTBOX_ID",
-    "S_HEADS",
-    "S_TAILS",
-	"ARROW",
-	"DOT",
-    "QNA_BOOK",
-    "QNA_TIMER",
-	"SAVAGE_CASH",
-	"SOUL",
-	"S_HEART",
-	"DAMAGE",
-	"DUNGEON",
-	"HEALTH",
-	"BOOST",
-	"S_LOVE",
-	"S_CAKE",
-	"S_CROWN",
-	"S_RIZZ",
-	"S_CAT",
-    "AURA",
-	"BAR_SHIELD",
-	"SKULL_SHIELD",
-	"DEVELOPER_BADGE",
-	"BUG_HUNTER_BADGE",
-	"SUPPORTER_BADGE",
-	"MEMBER_BADGE",
-	"LEVEL_50_BADGE",
-	"GAMEPASS_BADGE",
-	"RUM",
-	"RUM_BADGE",
-	"R_RING",
-	"M_RING",
-	"L_RING",
-	"GIFT_ROSE",
-	"GIFT_BASKET",
-	"GREEN_KEY",
-	"PURPLE_KEY",
-	"RED_KEY",
-	"BLUE_KEY",
-	"BLACK_KEY",
-	"BASIC_LOOTBOX",
-	"RARE_LOOTBOX",
-	"ETHEREAL_LOOTBOX",
-	"AURA_LOOTBOX",
-	"SAVAGE_LOOTBOX",
-]
-
-
-
-#================================================
 # Register command packages .
 import builtins
 
@@ -741,8 +560,6 @@ _emoji_ids = {
     "aura_lootbox_id": AURA_LOOTBOX_ID,
     "savage_lootbox_id": SAVAGE_LOOTBOX_ID,
 }
-for _name, _value in _emoji_ids.items():
-    setattr(builtins, _name, _value)
 
 from economy import register_economy_commands
 from games import register_games_commands
@@ -753,173 +570,32 @@ from commands.dungeon import register_dungeon_commands
 from commands.dungeon.clan import get_clan_by_user
 from commands.social import register_social_commands
 
-
-def load_badges():
-    return db_get("badges", {})
-
-
-def save_user_data(user_data, user_id, guild_id=None):
-    users_data = load_users()
-    users_data["users"][str(user_id)] = user_data
-    save_users(users_data)
-
-
-def save_disabled_channels(channels):
-    system_data = load_system()
-    system_data.setdefault("system", {})["disabled_channels"] = channels
-    save_system(system_data)
-
-
-def get_rules_embed():
-    return None
-
-
-def rules_accept_view():
-    return None
-
-
-disabled_channels = load_system().get("system", {}).get("disabled_channels", {})
-agreed_users = set(load_system().get("system", {}).get("rules_agreed_users", []))
-badge_list = load_badges()
-lootbox_items = {}
-bottle_items = {}
-key_items = {}
-dungeon_key_prices = {}
 emoji_ids = {}
 
 register_economy_commands(
     bot,
-    load_users=load_users,
-    save_users=save_users,
-    get_user_data=get_user_data,
-    save_user_data=save_user_data,
-    load_clans=lambda: load_clans_data().get("clans", {}),
-    get_clan_by_user=get_clan_by_user,
-    load_badges=load_badges,
-    save_badges=lambda data: (db_set("badges", data)),
-    badge_list={
-        "1": ("developer_badge", DEVELOPER_BADGE_ID),
-        "2": ("bug_hunter_badge", BUG_HUNTER_BADGE_ID),
-        "3": ("Support_badge", SUPPORTER_BADGE_ID),
-        "4": ("member_badge", MEMBER_BADGE_ID),
-        "5": ("50_level", LEVEL_50_BADGE_ID),
-        "6": ("gamepass_badge", GAMEPASS_BADGE_ID),
-        "7": ("rum_badge", RUM_BADGE_ID),
-    },
-    agreed_users=agreed_users,
-    constants={
-        "bot_owner_id": BOT_OWNER_ID,
-        "rum_id": RUM_ID,
-        "savage_cash_id": SAVAGE_CASH_ID,
-        "gift_rose_id": GIFT_ROSE_ID,
-        "gift_basket_id": GIFT_BASKET_ID,
-        "r_ring_id": R_RING_ID,
-        "m_ring_id": M_RING_ID,
-        "l_ring_id": L_RING_ID,
-        "green_key_id": GREEN_KEY_ID,
-        "purple_key_id": PURPLE_KEY_ID,
-        "red_key_id": RED_KEY_ID,
-        "blue_key_id": BLUE_KEY_ID,
-        "black_key_id": BLACK_KEY_ID,
-    },
-    bottle_items=bottle_items,
-    key_items=key_items,
-    lootbox_items=lootbox_items,
-    dungeon_key_prices=dungeon_key_prices,
 )
+
 register_games_commands(
     bot,
-    load_users=load_users,
-    save_users=save_users,
-    get_user_data=get_user_data,
-    save_user_data=save_user_data,
-    db_get=db_get,
-    db_set=db_set,
-    weighted_rng=WeightedRNG,
-    heads_emoji=S_HEADS,
-    tails_emoji=S_TAILS,
-    cash_emoji=SAVAGE_CASH,
-    arrow_emoji=ARROW,
-    dot_emoji=DOT,
-    red_flag_emoji=RED_FLAG,
-    bomb_emoji=S_BOMB,
-    green_flag_emoji=GREEN_FLAG,
-    pyramid_emoji=S_PYRAMID,
 )
+
 register_general_commands(
     bot,
-    load_system=load_system,
-    save_system=save_system,
-    db_get=db_get,
-    db_set=db_set,
-    db_has=db_has,
-    disabled_channels=disabled_channels,
-    save_disabled_channels=save_disabled_channels,
-    bot_owner_id=BOT_OWNER_ID,
-    agreed_users=agreed_users,
-    get_rules_embed=get_rules_embed,
-    rules_accept_view=rules_accept_view,
-    arrow_emoji=ARROW,
-    load_users=load_users,
-    get_user_data=get_user_data,
-    save_user_data=save_user_data,
 )
+
 register_dungeon_commands(
     bot,
-    load_users=load_users,
-    save_users=save_users,
-    get_user_data=get_user_data,
-    save_user_data=save_user_data,
-    db_get=db_get,
-    db_set=db_set,
-    load_clans_data=load_clans_data,
-    save_clans_data=save_clans_data,
-    load_system=load_system,
-    bottle_items=bottle_items,
-    bot_owner_id=BOT_OWNER_ID,
 )
+
 register_social_commands(
     bot,
-    load_users=load_users,
-    save_users=save_users,
-    get_user_data=get_user_data,
-    save_user_data=save_user_data,
-    load_badges=load_badges,
-    save_badges=lambda data: db_set("badges", data),
-    badge_list=badge_list,
-    emoji_ids=emoji_ids,
-    qna_book_emoji=QNA_BOOK,
-    qna_timer_emoji=QNA_TIMER,
-    arrow_emoji=ARROW,
-    owner_id=BOT_OWNER_ID,
-    share_emojis={
-        "dp_love": S_LOVE,
-        "s_cake": S_CAKE,
-        "s_crown": S_CROWN,
-        "rizzz": S_RIZZ,
-        "sp_cat": S_CAT,
-        "aura": AURA,
-    },
 )
+
 register_owner_commands(
     bot,
-    db_get=db_get,
-    db_set=db_set,
-    load_users=load_users,
-    save_users=save_users,
-    get_user_data=get_user_data,
-    load_system=load_system,
-    save_system=save_system,
-    load_shop=load_shop,
-    save_user_data=save_user_data,
-    bot_owner_id=BOT_OWNER_ID,
-    s_clock_id=S_CLOCK_ID,
-    auto_agree_user=auto_agree_user,
 )
 
-
-
-#============================================================
 # BOT TOKEN
 _token = _read_bot_token()
 if not _token:
