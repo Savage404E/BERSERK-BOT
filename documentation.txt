@@ -1,0 +1,283 @@
+BERSERK BOT - GUIDE
+==========================
+
+GETTING STARTED
+---------------
+Use the prefix configured for your server. The default prefix is "s" (for
+example: shelp). Server administrators can change it with prefix. Use slash
+commands where available. In the examples below, @user means mention a member.
+
+1. ECONOMY
+----------
+cash
+  View your wallet and bank balances.
+
+daily
+  Claim your daily cash reward. Keep your streak by claiming regularly; the
+  base reward is 2,000 cash, with eligible bonuses added.
+
+give @user <amount>
+  Send cash to another member. The total you can send in a rolling 24-hour
+  period depends on your level:
+    Level 1-4:    500,000 cash
+    Level 5-9:  2,000,000 cash
+    Level 10-14: 10,000,000 cash
+    Level 15-19: 20,000,000 cash
+    Level 20+:   50,000,000 cash
+  Only successful transfers count. If an amount is above your level's limit,
+  BERSERK tells you which level unlocks it. Limit warnings are sent at most
+  once per minute. Use "give" with no arguments to see your remaining limit.
+
+leaderboard (alias: lb)
+  See the server's cash and net-worth rankings.
+
+profile [@user] (alias: p)
+  View a profile. Your own profile has menus for titles, banners, display
+  settings, pets, badges, and connections.
+
+shop [page]
+  Browse the five shop pages. Page 1 includes shields and other game items.
+  Some items, including shields, must be bought with a shop button.
+
+buy <item ID>
+  Buy an item by its shop ID when direct ID purchase is supported.
+
+inventory [page] (alias: inv)
+  View your owned items.
+
+use <item ID>
+  Use or equip an eligible inventory item.
+
+trade
+  Start a trade with another member. Follow the prompts and confirm carefully.
+
+bank
+  Open the bank menu to manage wallet and bank cash.
+
+lottery [amount]
+  View the lottery or enter by choosing a cash amount.
+
+gamepass
+  View or buy available GamePasses.
+
+2. GAMES
+---------------------------
+rob @user
+  Try to steal 5-10% of the target's cash. Success chance is 60%; failure
+  chance is 40%. A real attempt starts a six-hour cooldown, whether it succeeds
+  or fails. A target with an active shield cannot be robbed by anyone; trying
+  to rob a shielded target does not start your cooldown. Bank cash is safe.
+  Silver Shield: 50,000 cash / 3 days. Gold Shield: 200,000 cash / 15 days.
+
+crime
+  Attempt a crime for a possible cash reward. Outcomes can include a fine or
+  jail; jail blocks game commands for 10 minutes. Crime has a five-minute
+  cooldown.
+
+work
+  Complete a work task for cash. Work has a one-minute cooldown.
+
+coinflip (alias: cf) <bet> [heads|tails]
+  Bet on a coin toss. Check your balance before wagering.
+
+slot <bet>
+  Play the slot machine with a cash bet.
+
+roulette (alias: rr) <bet>
+  Place a roulette bet.
+
+plinko <bet>
+  Play Plinko with a cash bet.
+
+highlow (alias: hl) <bet>
+  Play the card-based Higher or Lower game.
+
+pyramid <bet>
+  Play Pyramid and choose whether to continue as the risk increases.
+
+mine
+  Play the Mines game. Follow the game menu to make picks and collect or risk
+  your winnings.
+
+horse
+  Start a horse race and choose a horse through the game prompt.
+
+bullet <bet>
+  Start or join a Bullet Roulette lobby with a cash wager.
+
+rps [@user]
+  Play Rock-Paper-Scissors.
+
+sos @user1 @user2
+  Start a Split-or-Steal game with two members.
+
+3. HUNTING, FISHING, PETS, AND QUESTS
+-------------------------------------
+hunt (alias: h)
+  Hunt animals and collect rewards. Use the prompts to choose your actions.
+
+hunt_shop (alias: huntshop)
+  Browse hunting equipment.
+
+equip_gun <gun> (alias: gun)
+  Equip an owned hunting weapon.
+
+sell <animal/item> (alias: ssell)
+  Sell eligible hunting items.
+
+zoo [@user]
+  View your or another member's animal collection.
+
+zoolb
+  View the animal collection leaderboard.
+
+book
+  Browse the hunting and fishing collection guide.
+
+fish
+  Open the fishing game and follow its controls.
+
+quest
+  View and progress through available quests.
+
+dungeon
+  Open the dungeon game. Use its menus for parties, encounters, equipment, and
+  other dungeon actions.
+
+pet
+  View and care for your pet, including available pet activities.
+
+4. CLAN
+----------------------
+clan
+  Open the clan dashboard to create, join, manage, or upgrade a clan.
+
+company
+  Open your clan's company features.
+
+stock
+  View or manage company stock features.
+
+join
+  Join a clan using an available invitation.
+
+kick @user
+  Remove a member from your clan if you have permission.
+
+admin
+  Open clan administration tools if you have permission.
+
+invite_on / invite_off
+  Turn clan invitations on or off if you have permission.
+
+owzstart / owzstop
+  Start or stop the clan event where available and if permitted.
+
+clantransfer @user
+  Transfer clan leadership or ownership when eligible.
+
+5. SOCIAL COMMAND
+----------------------------------
+level [@user]
+  View level and XP progress. New users start at Level 1; command activity
+  earns XP.
+
+marry @user
+  Propose to a member. You need the required ring from the shop, and the other
+  member must accept.
+
+break
+  Request to end your marriage. A marriage must be at least one hour old.
+
+love @user / cake @user / aura @user
+  Send a social gift. Each gift type has its own cooldown.
+
+ship [@user]
+  View a compatibility score.
+
+enemy [@user]
+  View the rival/enemy score.
+
+avatar [@user]
+  View a member's avatar.
+
+banner [@user]
+  View a member's banner.
+
+quote <text> [@user]
+  Create a quote image with the supplied text and optional member.
+
+2048
+  Play 2048.
+
+country
+  Play the country-flag guessing game.
+
+qna
+  Start a question-and-answer prompt.
+
+8ball <question>
+  Ask the magic 8-ball a question.
+
+6. ACTIONS AND SERVER TOOLS
+---------------------------
+Action commands: punch, fight, slap, skick, kill, angry, dance, bully, race,
+cuddle, kiss, hug, stare, cheer, action, pat, joke, bite.
+  Use an action with an optional @user (for example: <prefix>hug @user).
+  Actions show an animation; the mentioned member can use the Payback button.
+  The slash /action command also offers a Kick selection.
+
+afk [reason]
+  Set or clear your AFK status.
+
+badge / badges
+  View your badge or browse badges.
+
+boost
+  Claim or view eligible server-boost rewards.
+
+roleshop
+  Browse eligible role purchases.
+
+help
+  Open BERSERK's interactive command guide.
+
+ping
+  Check bot latency.
+
+server
+  View server information.
+
+website / github
+  Open BERSERK's website or source repository.
+
+count
+  View the configured YouTube subscriber counter.
+
+rules (alias: rule)
+  View server rules. Rule agreement is recorded automatically when you use the
+  bot for the first time.
+
+prefix [new prefix]
+  Server administrators can view or change the server prefix. Prefixes can be
+  up to five characters.
+
+manage
+  Server administrators can manage which bot commands are available in
+  channels.
+
+event
+  Restricted event-management command.
+
+gstart
+  Start a giveaway or cash event where authorized.
+
+COMMAND NOTES
+-------------
+1. Use the configured server prefix; the default is "s". Slash commands are
+   available for many, but not all, commands.
+2. Cash bets, purchases, trades, and transfers require sufficient funds or
+   eligible inventory.
+3. Cooldowns, shields, permissions, and game prompts are enforced by BERSERK.
+   Read the bot's response before confirming a purchase, wager, or transfer.
+4. For a command-specific prompt, use help or ask a server moderator.
